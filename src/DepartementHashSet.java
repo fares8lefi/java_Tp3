@@ -1,7 +1,4 @@
-import java.util.Comparator;
-import java.util.HashSet;
-import java.util.Iterator;
-import java.util.TreeSet;
+import java.util.*;
 
 public class DepartementHashSet implements IDepartement<Depart> {
     private HashSet<Depart> departements;

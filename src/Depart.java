@@ -62,4 +62,5 @@ public class Depart implements Comparable<Depart>{
     public int compareTo(Depart o) {
         return this.id-o.id;
     }
+
 }
